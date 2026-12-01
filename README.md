@@ -59,7 +59,6 @@ Before handing off a page, test it inside a copy of the live page, at
 
 ## Pending from the practice
 
-- [ ] URL of the ectropion page (link in the comparison note is `#`).
 - [ ] Upload the four section photos to Cloudinary (`dsjbq35es`) and swap the
       local `images/*.webp` paths, including `og:image`. The hero already
       comes from Cloudinary (the eye close-up shared with the Ziplyft page).
